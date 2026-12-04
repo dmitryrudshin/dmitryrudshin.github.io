@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dmitry Rudshin</title>
+    <meta
+      name="description"
+      content="Dmitry Rudshin is an MSc Computer Science student at the University of Zurich and ETH Zurich who builds LLM agents, speech systems and robot world models."
+    />
+    <meta name="author" content="Dmitry Rudshin" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://dmitryrudshin.github.io/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Dmitry Rudshin" />
+    <meta property="og:url" content="https://dmitryrudshin.github.io/" />
+    <meta property="og:title" content="Dmitry Rudshin" />
+    <meta
+      property="og:description"
+      content="LLM agents, speech systems and robot world models. MSc Computer Science at the University of Zurich and ETH Zurich."
+    />
+    <meta property="og:image" content="https://dmitryrudshin.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dmitry Rudshin" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dmitry Rudshin" />
+    <meta name="twitter:image" content="https://dmitryrudshin.github.io/og.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
+
+    <!-- Theme before paint: dark unless the visitor picked light. -->
+    <script>
+      try {
+        if (localStorage.getItem("dr-theme") !== "light") document.documentElement.dataset.theme = "dark";
+      } catch (e) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Dmitry Rudshin",
+        "url": "https://dmitryrudshin.github.io/",
+        "email": "mailto:dmitry.rudshin@gmail.com",
+        "sameAs": ["https://www.linkedin.com/in/dmitry-rudshin", "https://github.com/dmitryrudshin"],
+        "affiliation": [
+          { "@type": "CollegeOrUniversity", "name": "University of Zurich" },
+          { "@type": "CollegeOrUniversity", "name": "ETH Zurich" }
+        ],
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Eindhoven University of Technology" }
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/home-BUw4c3E_.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/models-hCHcw6me.js">
+    <link rel="stylesheet" crossorigin href="/assets/home-BQY_wWqb.css">
+  </head>
+  <body>
+    <header class="site-header wrap">
+      <a class="brand" href="/">
+        <img src="/favicon.svg" width="28" height="28" alt="" />
+        Dmitry Rudshin
+      </a>
+      <nav aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#model-space">Model Space</a>
+        <a href="#photos">Photos</a>
+        <a href="#papers">Papers</a>
+        <a href="#about">About</a>
+        <a href="/CV_Dmitry_Rudshin.pdf">CV</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme"></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero wrap">
+        <div>
+          <h1>Dmitry Rudshin</h1>
+          <p class="lede">
+            I build AI systems and then find out what happens when real people use them. So far: an LLM that
+            interviewed a thousand Norwegian business owners, a robot arm that plans its moves by imagining video, and
+            a copilot that listens to support calls. I'm doing my Master's in AI at the University of Zurich and ETH.
+          </p>
+          <p class="available">
+            Looking for an internship or thesis in applied AI in Zurich from February 2027.
+            <a href="mailto:dmitry.rudshin@gmail.com">Get in touch</a>
+          </p>
+          <p class="icon-links">
+            <a href="https://github.com/dmitryrudshin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" /></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/dmitry-rudshin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" /></svg>LinkedIn</a>
+            <a href="mailto:dmitry.rudshin@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" /><path d="m3.5 6.5 8.5 6.5 8.5-6.5" /></svg>Email</a>
+            <a href="/CV_Dmitry_Rudshin.pdf"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M6.5 2.5H14l5 5v13a1 1 0 0 1-1 1H6.5a1 1 0 0 1-1-1v-17a1 1 0 0 1 1-1Z" /><path d="M14 2.5v5h5M8.5 12.5h7M8.5 16.5h7" /></svg>CV</a>
+          </p>
+        </div>
+        <img class="portrait" src="/images/photos/portrait.webp" width="720" height="720" alt="Dmitry Rudshin by a harbour on a sunny day" />
+      </section>
+
+      <section class="wrap" id="work">
+        <h2>Work</h2>
+
+        <article class="feature">
+          <video
+            muted
+            loop
+            playsinline
+            controls
+            preload="none"
+            poster="/images/photos/world-model-poster.webp"
+            aria-label="World model plan beside the real robot, 8× speed"
+          >
+            <source src="/media/world-model-plan-vs-action.mp4" type="video/mp4" />
+          </video>
+          <div class="feature-text">
+            <div>
+              <h3>A robot that imagines before it moves</h3>
+              <p class="meta">Robot Learning, ETH Zurich · 2026</p>
+            </div>
+            <div>
+              <p>
+                On the left is what the robot thinks will happen. On the right is what happened. A Cosmos-Predict 2
+                video model, fine-tuned on 900 pushing demos we recorded ourselves, imagines the next frames, and an
+                action decoder turns that into joint commands for a LeRobot SO-101 arm. It pushes objects into goal
+                circles and around an obstacle, including objects it has never seen.
+              </p>
+              <p>
+                It was the best world model among the course teams, and we got to demo it to Yann LeCun, Vladlen
+                Koltun and Jitendra Malik.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article class="lead">
+          <img src="/images/photos/interviewer-ui.webp" width="1200" height="715" loading="lazy" alt="The AI interviewer inside the survey, asking in Norwegian: Can you describe your most important work tasks? Below are an answer box and buttons to record or send the answer" />
+          <div>
+            <h3>An interviewer that doesn't get tired</h3>
+            <p class="meta">University of Stavanger · 2025–2026</p>
+            <p>
+              I built and ran the AI interviewer behind a national study of how Norwegian businesses use AI. It holds
+              a real conversation: it asks one clear question at a time, follows up on what you said, keeps the
+              interview on topic and takes typed or spoken answers in Norwegian.
+            </p>
+            <p>
+              Getting it there meant rewriting how it asks questions, wiring it into the Qualtrics survey, tracking
+              cost per interview, and deploying it on a server I load-tested with 150 people talking at once. In
+              production it interviewed 1,095 people, 745 of them all the way to the end, in about ten minutes each.
+            </p>
+            <p class="links">
+              <a href="https://github.com/dmitryrudshin/interviews-UiS">Code</a>
+              <a href="https://dx.doi.org/10.2139/ssrn.4583756">The research framework it started from</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="feature">
+          <video
+            muted
+            loop
+            playsinline
+            controls
+            preload="none"
+            poster="/images/photos/rigor-poster.webp"
+            aria-label="RIGOR results: reconstructed floors, a fly-through along the predicted path, a view being repaired and a revisit being matched"
+          >
+            <source src="/media/rigor-results-overview.mp4" type="video/mp4" />
+          </video>
+          <div class="feature-text">
+            <div>
+              <h3>Mapping building sites from a helmet camera</h3>
+              <p class="meta">RIGOR · 3DV 2027 · ETH Zurich with Hilti</p>
+            </div>
+            <div>
+              <p>
+                Someone walks a building site with a 360° camera on their helmet, and RIGOR rebuilds the floor in 3D.
+                Each panorama is cut into four views that a frozen Depth Anything 3 model reads as a small camera rig.
+                When one view disagrees with the other three, it gets repaired. When the walk comes back to a spot it
+                has seen before, the four views recognise it, and a pose graph straightens out the drift along the
+                whole path.
+              </p>
+              <p>
+                It began as a project in ETH's 3D Vision course and became a 3DV 2027 paper with Marc Pollefeys and
+                Hilti. I built the evaluation framework: the trajectory metrics and visualisations for the course
+                version, then the geometry evaluation against LiDAR scans for the paper. That's how we know it beats
+                the baselines, with an F-score of 0.87 against 0.83 for the best one.
+              </p>
+              <p class="links">
+                <a href="https://arxiv.org/abs/2609.13504">Paper</a>
+                <a href="https://tangenth.github.io/RIGOR-project-page/">Project page</a>
+                <a href="https://github.com/TangentH/RIGOR">Code</a>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <div class="cards">
+          <article class="card">
+            <img src="/images/photos/copilot-dashboard.webp" width="1020" height="612" loading="lazy" alt="Call Support Copilot dashboard analysing an uploaded call" />
+            <h3>Call Support Copilot</h3>
+            <p class="meta">SwissText 2026 · UZH</p>
+            <p>
+              Listens to a support call and tells the agent what was said, in which language, how the caller feels and
+              what they want. Whisper, speech emotion recognition and a fine-tuned DistilBERT, running faster than
+              real time at 6.6% WER and 87% intent accuracy. I built the system and co-wrote and presented the paper.
+            </p>
+            <p class="links">
+              <a href="https://aclanthology.org/2026.swisstext-1.6/">Paper</a>
+              <a href="https://github.com/dmitryrudshin/ETSP-Project">Code</a>
+            </p>
+          </article>
+
+          <article class="card">
+            <img src="/images/photos/watsonx-agent.webp" width="1400" height="840" loading="lazy" alt="Chat interface of the Skill-Gap Profiler agent greeting a user" />
+            <h3>Skill-gap profiler</h3>
+            <p class="meta">IBM watsonx Agentic AI Challenge, for getAbstract · 2026</p>
+            <p>
+              An agent that chats with you about your job, works out which skills you have and which you're missing,
+              and only hands over a profile once its own checks pass. The scoring is done by deterministic tool calls,
+              not by the model's mood. Team of four; I worked on the agent and presented the architecture.
+            </p>
+          </article>
+        </div>
+
+        <p class="also">
+          Also: a real-time AI video concierge for ARAMEDES that talks customers through setting up a watch, a RAG
+          course assistant for the University of Stavanger, and
+          <a href="https://github.com/dmitryrudshin?tab=repositories">more on GitHub</a>.
+        </p>
+      </section>
+
+      <section class="wrap model-space" id="model-space">
+        <a class="shot" href="/model-space/" aria-label="Open Model Space">
+          <img class="shot-light" src="/images/model-space-light.webp" width="1600" height="1000" loading="lazy" alt="Model Space: AI models as points in a 3D cube with the frontier drawn through them" />
+          <img class="shot-dark" src="/images/model-space-dark.webp" width="1600" height="1000" loading="lazy" alt="Model Space in dark mode: AI models as points in a 3D cube with the frontier drawn through them" />
+        </a>
+        <div>
+          <h2>Model Space</h2>
+          <p>
+            I kept losing track of which AI model was actually worth using, so I made a map. It puts
+            <span data-ms-models>93</span> models in a 3D cube by how smart they are, what a task costs and how long
+            it takes, and draws the frontier through the ones nothing else beats.
+          </p>
+          <p>It's more fun to fly around in than to read about.</p>
+          <p><a class="button" href="/model-space/">Open Model Space</a></p>
+        </div>
+      </section>
+
+      <section class="wrap" id="photos">
+        <h2>Photos</h2>
+        <div class="photos">
+          <figure>
+            <img src="/images/photos/lecun.webp" width="960" height="1200" loading="lazy" alt="Dmitry Rudshin with Yann LeCun" />
+            <figcaption>With Yann LeCun, at the conference where we demoed the robot.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/photos/demo-table.webp" width="1440" height="900" loading="lazy" alt="The SO-101 robot arm on a mat with painted goal circles, a red cylinder and a white polyhedron" />
+            <figcaption>The demo table. The camera mast is held together with tape, as it should be.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/photos/reconstruction-eval.webp" width="1250" height="750" loading="lazy" alt="Construction-site floor plan with the estimated camera path lying on top of the ground truth" />
+            <figcaption>One of my RIGOR evaluation plots: the estimated camera path on top of the ground truth.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/photos/testdata-ai.webp" width="1300" height="780" loading="lazy" alt="Analytics app answering a question about material-testing data with a chart and a trend line" />
+            <figcaption>TestData AI, a hackathon build for ZwickRoell: ask your test data questions in plain language.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/photos/swisstext-presenting.webp" width="960" height="1280" loading="lazy" alt="Dmitry Rudshin giving a thumbs up next to the Call Support Copilot poster" />
+            <figcaption>Presenting at SwissText 2026.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/photos/splitsnap.webp" width="1300" height="780" loading="lazy" alt="SplitSnap landing page with a sample restaurant bill" />
+            <figcaption>SplitSnap, from the IBM Dev Day hackathon: split dinner without the group-chat maths.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wrap" id="papers">
+        <h2>Papers</h2>
+
+        <article class="paper">
+          <h3><a href="https://arxiv.org/abs/2609.13504">RIGOR: Rig-Informed Geometry for Omnidirectional Reconstruction</a></h3>
+          <p>
+            Tingjun Huang, <strong>Dmitry Rudshin</strong>, Mathieu Meyer, Pietro Bonazzi, Marc Pollefeys, Emilia
+            Szymańska
+          </p>
+          <p class="meta">
+            To appear at 3DV 2027 ·
+            <a href="https://arxiv.org/abs/2609.13504">arXiv:2609.13504</a> ·
+            <a href="https://tangenth.github.io/RIGOR-project-page/">Project page</a>
+          </p>
+        </article>
+
+        <article class="paper">
+          <h3>
+            <a href="https://aclanthology.org/2026.swisstext-1.6/">
+              Call Support Copilot: A Reproducible Multimodal System for Speech Emotion Recognition, Intent
+              Understanding, and Agent Assistance
+            </a>
+          </h3>
+          <p>Khoshimov Rakhmatillokhon, <strong>Dmitry Rudshin</strong>, Yanyang Luo</p>
+          <p class="meta">
+            SwissText 2026, pp. 75–81 ·
+            <a href="https://aclanthology.org/2026.swisstext-1.6.pdf">PDF</a> ·
+            <a href="/images/photos/swisstext-poster.webp">Poster</a>
+          </p>
+          <details>
+            <summary>BibTeX</summary>
+            <pre><code>@inproceedings{rakhmatillokhon-etal-2026-call,
+    title = "Call Support Copilot: A Reproducible Multimodal System for Speech Emotion Recognition, Intent Understanding, and Agent Assistance",
+    author = "Rakhmatillokhon, Khoshimov and Rudshin, Dmitry and Luo, Yanyang",
+    booktitle = "Proceedings of the 11th Edition of the {S}wiss Text Analytics Conference",
+    month = jun,
+    year = "2026",
+    address = "Zurich, Switzerland",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.swisstext-1.6/",
+    pages = "75--81"
+}</code></pre>
+          </details>
+        </article>
+      </section>
+
+      <section class="wrap about" id="about">
+        <div>
+          <h2>About</h2>
+          <p>
+            I did my bachelor's in Computer Science at TU Eindhoven and moved to Zurich in 2025 for a Master's in AI
+            at the University of Zurich, where I also take the ETH courses I can't resist: Robot Learning, 3D Vision,
+            Probabilistic AI and Mixed Reality.
+          </p>
+          <p>
+            What I like most is the stretch between a model that works in a notebook and a system someone relies on.
+            That's where the evaluation, the load tests and the awkward edge cases live, and it's where most of my
+            projects end up.
+          </p>
+          <p>
+            I speak Norwegian, Russian and English fluently, German well enough to get by, and enough Dutch and
+            Spanish to order coffee.
+          </p>
+        </div>
+        <div>
+          <h2>So far</h2>
+          <ul class="timeline">
+            <li><span>2026</span> Software developer (contract), ARAMEDES, Zurich</li>
+            <li><span>2025–26</span> Agentic AI research engineer, University of Stavanger</li>
+            <li><span>2025–</span> MSc Computer Science (AI), University of Zurich, and special student at ETH Zurich</li>
+            <li><span>2025</span> AI chatbot developer, University of Stavanger</li>
+            <li><span>2021–25</span> BSc Computer Science and Engineering, TU Eindhoven</li>
+          </ul>
+          <p class="meta">The full version is in my <a href="/CV_Dmitry_Rudshin.pdf">CV</a>.</p>
+        </div>
+      </section>
+
+      <section class="wrap contact" id="contact">
+        <div>
+          <h2>Say hi</h2>
+          <p class="statement"><a href="mailto:dmitry.rudshin@gmail.com">dmitry.rudshin@gmail.com</a></p>
+          <p class="icon-links">
+            <a href="https://github.com/dmitryrudshin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" /></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/dmitry-rudshin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" /></svg>LinkedIn</a>
+            <a href="mailto:dmitry.rudshin@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" /><path d="m3.5 6.5 8.5 6.5 8.5-6.5" /></svg>Email</a>
+            <a href="/CV_Dmitry_Rudshin.pdf"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke"><path d="M6.5 2.5H14l5 5v13a1 1 0 0 1-1 1H6.5a1 1 0 0 1-1-1v-17a1 1 0 0 1 1-1Z" /><path d="M14 2.5v5h5M8.5 12.5h7M8.5 16.5h7" /></svg>CV</a>
+          </p>
+        </div>
+        <figure class="cloud">
+          <div class="viewport"><canvas data-pointcloud aria-hidden="true"></canvas></div>
+          <figcaption>Drag to orbit. Just a cool point cloud thingy.</figcaption>
+        </figure>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>© <span data-year>2026</span> Dmitry Rudshin · Zurich</p>
+    </footer>
+
+  </body>
+</html>
